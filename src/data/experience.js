@@ -1,5 +1,13 @@
 export const experience = [
   {
+    title: 'Technical Lead — Starberry System',
+    description:
+      'Leading frontend development for an AgTech startup focused on vertical strawberry farming. Built the company website and technical interface from scratch using React and Tailwind CSS. Designing responsive marketing pages and investor-facing materials to support seed funding efforts.',
+    date: '2025 — Present',
+    tech: ['React', 'TailwindCSS', 'Next.js', 'TypeScript', 'Vercel'],
+    website: 'https://starberrysystem.com',
+  },
+  {
     title: 'Technical Lead – Tech Marketing LLC',
     description:
       'Lead frontend development for high-converting landing pages and eCommerce funnels. Collaborated closely with media buyers and creative teams to build marketing funnels. Implemented analytics infrastructure using Meta Pixel, GA4, and server-side tracking (Stape, GTM). Supported ongoing A/B tests, performance optimization, and conversion tracking.',
