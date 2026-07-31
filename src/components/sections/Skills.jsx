@@ -23,7 +23,7 @@ export const Skills = ({ sectionRefs }) => {
                 {items.map(item => (
                   <span
                     key={item}
-                    className="rounded-full bg-[#0f2c3f] px-3 py-1 text-xs font-medium text-[#7dd3fc]"
+                    className="rounded-full bg-[#0f2c3f] px-2 py-0.5 text-[10px] font-medium text-[#7dd3fc] sm:px-3 sm:py-1 sm:text-xs"
                   >
                     {item}
                   </span>
