@@ -1,4 +1,4 @@
-import { FaGithub, FaLinkedin } from 'react-icons/fa'
+import { FaEnvelope, FaGithub, FaLinkedin } from 'react-icons/fa'
 
 export const Sidebar = ({
   sections,
@@ -13,10 +13,10 @@ export const Sidebar = ({
         <div className="space-y-10">
           <div className="space-y-4">
             <h1 className="text-4xl font-extrabold text-[#ccd6f6] md:text-5xl">Mike Starr</h1>
-            <h2 className="text-xl font-medium text-[#ccd6f6] lg:text-xl">Front End Engineer</h2>
+            <h2 className="text-xl font-medium text-[#ccd6f6] lg:text-xl">AI Engineer</h2>
             <p className="leading-relaxed text-gray-400 lg:text-base">
-              I build accessible, pixel-perfect digital
-              <br /> experiences for the web.
+              I build AI agents and LLM-integrated applications, backed by years of production
+              full-stack engineering.
             </p>
           </div>
 
@@ -51,22 +51,31 @@ export const Sidebar = ({
           </nav>
         </div>
 
-        <div className="flex space-x-6 text-2xl text-gray-400 lg:mt-10 lg:mb-24 lg:text-2xl">
+        <div className="space-y-4 lg:mt-10 lg:mb-24">
+          <div className="flex space-x-6 text-2xl text-gray-400 lg:text-2xl">
+            <a
+              href="https://github.com/mikestarrdev"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+            >
+              <FaGithub />
+            </a>
+            <a
+              href="https://linkedin.com/in/mike-starr"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+            >
+              <FaLinkedin />
+            </a>
+          </div>
           <a
-            href="https://github.com/mikestarrdev"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="GitHub"
+            href="mailto:mike@techmarketingllc.com"
+            className="flex items-center gap-2 text-sm text-gray-400 transition-colors hover:text-[#ccd6f6]"
           >
-            <FaGithub />
-          </a>
-          <a
-            href="https://linkedin.com/in/mike-starr"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn"
-          >
-            <FaLinkedin />
+            <FaEnvelope className="text-base" />
+            mike@techmarketingllc.com
           </a>
         </div>
       </div>

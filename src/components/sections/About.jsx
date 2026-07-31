@@ -11,30 +11,22 @@ export const About = ({ sectionRefs }) => {
           About
         </h2>
         <p>
-          I'm a frontend developer focused on building fast, conversion-optimized web experiences
-          using TypeScript and React-based interfaces.
+          I'm an AI engineer building agents and LLM-integrated applications: voice AI
+          receptionists, autonomous workflow agents, and computer vision pipelines that turn
+          unstructured data into usable products.
         </p>
         <br />
         <p>
-          In 2022, I completed a full-stack coding bootcamp with over 600 hours of hands-on
-          coursework, gaining practical experience across the web stack from responsive React UIs to
-          backend logic with Node.js and APIs.
+          That's backed by years of full-stack engineering experience. I've contributed core
+          features to a peer-to-peer trading platform that processed over $4B in volume, and I hold
+          a full-stack coding bootcamp certification covering the web stack end to end, from React
+          UIs to backend APIs.
         </p>
         <br />
         <p>
-          Currently, I'm designing the full technical interface and website for Starberry System, an
-          AgTech company developing vertical farming technology for premium strawberry production.
-        </p>
-        <br />
-        <p>
-          Previously, I built internal tools for a trading platform that processed over $4B in
-          volume, enabling affiliate marketers to launch and scale campaigns efficiently. My
-          experience spans ad funnels, attribution tracking, and UI development.
-        </p>
-        <br />
-        <p>
-          When I'm not coding, I'm trail running, weightlifting, cold plunging, testing campaigns,
-          or exploring new AI tools.
+          Currently, I run freelance web development and technical consulting through Tech
+          Marketing LLC, building AI agents and applications for clients and independent projects
+          alike. See below for what I've built.
         </p>
       </div>
     </section>
