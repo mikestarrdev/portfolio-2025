@@ -1,4 +1,4 @@
-import { FaEnvelope, FaGithub, FaLinkedin } from 'react-icons/fa'
+import { FaEnvelope, FaGithub, FaLinkedin, FaYoutube } from 'react-icons/fa'
 
 export const Sidebar = ({
   sections,
@@ -68,6 +68,14 @@ export const Sidebar = ({
               aria-label="LinkedIn"
             >
               <FaLinkedin />
+            </a>
+            <a
+              href="https://www.youtube.com/@techmarketingllc"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="YouTube"
+            >
+              <FaYoutube />
             </a>
           </div>
           <a
