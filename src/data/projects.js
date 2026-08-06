@@ -5,7 +5,7 @@ export const projects = [
       'Computer vision tool that scans satellite imagery to identify properties and generate qualified leads for service companies.',
     image: '/aeroleads.webp',
     tech: ['Next.js', 'TypeScript', 'Claude Vision API', 'Google Maps Static/Geocoding APIs'],
-    links: [{ label: 'Live Site', href: 'https://aeroleads.app/' }],
+    links: [{ label: 'App', href: 'https://aeroleads.app/' }],
   },
   {
     title: 'Preflight',
@@ -14,7 +14,7 @@ export const projects = [
     image: '/preflight.webp',
     tech: ['Next.js', 'TypeScript', 'RAG', 'Supabase/pgvector', 'Claude API', 'Evals'],
     links: [
-      { label: 'Live Site', href: 'https://www.preflightads.com/' },
+      { label: 'App', href: 'https://www.preflightads.com/' },
       { label: 'GitHub', href: 'https://github.com/mikestarrdev/preflight' },
     ],
   },
@@ -50,7 +50,7 @@ export const projects = [
       'Designed the UX and built the complete frontend for an AgTech startup developing vertical strawberry farming technology, using Claude to accelerate development. Responsive marketing site and investor-facing materials supporting seed funding efforts.',
     image: '/starberry.webp',
     tech: ['TypeScript', 'React', 'Next.js', 'TailwindCSS', 'Claude'],
-    links: [{ label: 'Live Site', href: 'https://starberrysystem.com' }],
+    links: [{ label: 'App', href: 'https://starberrysystem.com' }],
   },
   {
     title: 'AirSwap Web',
@@ -60,7 +60,7 @@ export const projects = [
     tech: ['TypeScript', 'React', 'Styled Components', 'Redux'],
     links: [
       { label: 'GitHub', href: 'https://github.com/airswap/airswap-web' },
-      { label: 'Live Site', href: 'https://swap.eth.limo/#/' },
+      { label: 'App', href: 'https://swap.eth.limo/#/' },
     ],
   },
   {
@@ -71,7 +71,7 @@ export const projects = [
     tech: ['TypeScript', 'React', 'Tailwind'],
     links: [
       { label: 'GitHub', href: 'https://github.com/airswap/airswap-member-dashboard' },
-      { label: 'Live Site', href: 'https://dao.airswap.eth.limo/' },
+      { label: 'App', href: 'https://dao.airswap.eth.limo/' },
       { label: 'Demo', href: 'https://vimeo.com/874258804?share=copy' },
     ],
   },
